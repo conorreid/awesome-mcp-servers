@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- [Regesto](https://github.com/conorreid/eu-procurement-workflows-mcp) - Hosted Streamable HTTP MCP server (`https://regesto.feraldaemon.com/mcp`) for quote- and bounding-box-verified PDF extraction on any custom JSON schema (10 free docs), plus EU public tender guarantees and deadlines.
 
 
 <br />
